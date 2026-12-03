@@ -23,7 +23,8 @@
         "0.13.0": "https://pluto-lang.org/wasm-builds/pluto/0.13.0/pluto.js",
         "0.13.1": "https://pluto-lang.org/wasm-builds/pluto/0.13.1/pluto.js",
         "0.13.2": "https://pluto-lang.org/wasm-builds/pluto/0.13.2/pluto.js",
-        "0.13.3": "https://pluto-lang.org/wasm-builds/pluto/0.13.3/pluto.js"
+        "0.13.3": "https://pluto-lang.org/wasm-builds/pluto/0.13.3/pluto.js",
+        "0.14.0-dev-f6eb338": "https://pluto-lang.org/wasm-builds/pluto/0.14.0-dev-f6eb338/pluto.js"
     },
     "libpluto": {
         "0.8.0": "https://pluto-lang.org/wasm-builds/pluto/0.8.0/libpluto.js",
@@ -51,7 +52,8 @@
         "0.13.0": "https://pluto-lang.org/wasm-builds/pluto/0.13.0/libpluto.js",
         "0.13.1": "https://pluto-lang.org/wasm-builds/pluto/0.13.1/libpluto.js",
         "0.13.2": "https://pluto-lang.org/wasm-builds/pluto/0.13.2/libpluto.js",
-        "0.13.3": "https://pluto-lang.org/wasm-builds/pluto/0.13.3/libpluto.js"
+        "0.13.3": "https://pluto-lang.org/wasm-builds/pluto/0.13.3/libpluto.js",
+        "0.14.0-dev-f6eb338": "https://pluto-lang.org/wasm-builds/pluto/0.14.0-dev-f6eb338/libpluto.js"
     },
     "lua": {
         "5.1.1": "https://pluto-lang.org/wasm-builds/lua/5.1.1/lua.js",

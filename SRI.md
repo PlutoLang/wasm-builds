@@ -103,3 +103,8 @@
 ```html
 <script src="https://pluto-lang.org/wasm-builds/pluto/0.13.3/libpluto.js" integrity="sha384-8DyF3kX2ceDHy5tY66xfqtsH6s5J1Wny1QbHZdl4/2XVmRacMiMhLnjGDY4fkhK7" crossorigin="anonymous"></script>
 ```
+## pluto 0.14.0-dev-f6eb338
+```html
+<script type="module" src="https://pluto-lang.org/wasm-builds/pluto/0.14.0-dev-f6eb338/libpluto-wrapper.mjs" integrity="sha384-xcDgIRmuZsVEAGXc1JkMH7WCTHWDArFRVY1UC4OG6/pGkUOq+eyLgjai3TYh/KId" crossorigin="anonymous"></script>
+<script src="https://pluto-lang.org/wasm-builds/pluto/0.14.0-dev-f6eb338/libpluto.js" integrity="sha384-LgjmLicHIRUxUAr0+zD7rvWa55n2UcTCMvoHy0Sr79uc4Vsyr2U5WuxUuXrd6Bip" crossorigin="anonymous"></script>
+```
